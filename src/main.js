@@ -12,9 +12,9 @@ const works = [
     creator: '幸运の小韩',
     // 图片地址：可以填网络图片链接，也可以把图片放进 src/assets 文件夹后 import 进来再填变量名
     images: [
-      'https://picsum.photos/seed/work-1-0/600/750',
-      'https://picsum.photos/seed/work-1-1/600/750',
-      'https://picsum.photos/seed/work-1-2/600/750',
+      '/photos/1.jpg',
+      '/photos/2.jpg',
+      '/photos/3.jpg',
     ],
   },
   {
@@ -25,22 +25,22 @@ const works = [
     lead: '风巨大，世纪晚霞火烧云烧的也不烈，但超级开心哈哈哈哈。',
     creator: '小韩小韩',
     images: [
-      'https://picsum.photos/seed/work-2-0/600/750',
-      'https://picsum.photos/seed/work-2-1/600/750',
-      'https://picsum.photos/seed/work-2-2/600/750',
+      '/photos/4.jpg',
+      '/photos/5.jpg',
+      '/photos/6.jpg',
     ],
   },
   {
     id: 3,
     date: '2025.11.1',
-    title: '浮山森林公园 3',
+    title: '浮山森林公园 ',
     tags: ['绿油油', '回归自然'],
-    lead: '小韩，常璐，DJの三人行，浮山忒大了根本逛不完',
+    lead: '小韩，常璐，DJの三人行，浮山太大了根本逛不完',
     creator: '快乐の小韩',
     images: [
-      'https://picsum.photos/seed/work-3-0/600/750',
-      'https://picsum.photos/seed/work-3-1/600/750',
-      'https://picsum.photos/seed/work-3-2/600/750',
+      '/photos/7.jpg',
+      '/photos/8.jpg',
+      '/photos/9.jpg',
     ],
   },
   {
@@ -48,12 +48,12 @@ const works = [
     date: '2025.11.7',
     title: '八大关',
     tags: ['秋雨', '淀粉肠'],
-    lead: '没赶上蓝调时刻，也是非常浪漫哈哈哈哈',
+    lead: '没赶上蓝调时刻，一起躲雨也是非常快乐哈哈哈哈',
     creator: '躲雨の小韩',
     images: [
-      'https://picsum.photos/seed/work-4-0/600/750',
-      'https://picsum.photos/seed/work-4-1/600/750',
-      'https://picsum.photos/seed/work-4-2/600/750',
+      '/photos/10.jpg',
+      '/photos/11.jpg',
+      '/photos/12.jpg',
     ],
   },
   {
@@ -64,9 +64,9 @@ const works = [
     lead: 'OMG，这天的我在亲爱的老常璐鼓励下给三个陌生人分享了照片涅，美哉美哉',
     creator: '社牛の小韩',
     images: [
-      'https://picsum.photos/seed/work-5-0/600/750',
-      'https://picsum.photos/seed/work-5-1/600/750',
-      'https://picsum.photos/seed/work-5-2/600/750',
+      '/photos/13.jpg',
+      '/photos/14.jpg',
+      '/photos/15.jpg',
     ],
   },
   {
@@ -77,9 +77,9 @@ const works = [
     lead: '遛弯消食，跷跷板，跟不上的广场舞，平淡的日子里溢出的幸福',
     creator: '快乐の小韩',
     images: [
-      'https://picsum.photos/seed/work-6-0/600/750',
-      'https://picsum.photos/seed/work-6-1/600/750',
-      'https://picsum.photos/seed/work-6-2/600/750',
+      '/photos/16.jpg',
+      '/photos/17.jpg',
+      '/photos/18.jpg',
     ],
   },
   {
@@ -90,9 +90,9 @@ const works = [
     lead: '吹海风，看日落，下一次带两瓶饮料干杯哈哈哈哈',
     creator: '幸福小韩 ',
     images: [
-      'https://picsum.photos/seed/work-7-0/600/750',
-      'https://picsum.photos/seed/work-7-1/600/750',
-      'https://picsum.photos/seed/work-7-2/600/750',
+      '/photos/19.jpg',
+      '/photos/20.jpg',
+      '/photos/21.jpg',
     ],
   },
   {
@@ -103,9 +103,9 @@ const works = [
     lead: ' 幸福降临在掌心，在你身边好安心啊啊啊',
     creator: '燃尽の小韩',
     images: [
-      'https://picsum.photos/seed/work-8-0/600/750',
-      'https://picsum.photos/seed/work-8-1/600/750',
-      'https://picsum.photos/seed/work-8-2/600/750',
+      '/photos/22.jpg',
+      '/photos/23.jpg',
+      '/photos/24.jpg',
     ],
   },
 ];
